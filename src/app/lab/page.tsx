@@ -1,4 +1,3 @@
-
 "use client"
 
 import { useState } from "react"
@@ -9,6 +8,7 @@ import { Slider } from "@/components/ui/slider"
 import { Badge } from "@/components/ui/badge"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Play, Pause, RotateCcw, Info, Settings2, BarChart2 } from "lucide-react"
+import { cn } from "@/lib/utils"
 
 export default function LabPage() {
   const [isPlaying, setIsPlaying] = useState(false)
